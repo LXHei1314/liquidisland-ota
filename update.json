@@ -2,9 +2,9 @@
   "version": "2.5.1.8b",
   "versionCode": 27,
   "apk": {
-    "url": "https://cdn.jsdelivr.net/gh/LXHei1314/liquidisland-ota@main/LiquidIsland-2.5.1.8b-LXH-final105.apk.enc",
-    "sha256": "64ebc03ef26ac10fd2d81d6af08acbbd583d877108e9026e964acdb276bd223e",
-    "size": 20288498
+    "url": "https://cdn.jsdelivr.net/gh/LXHei1314/liquidisland-ota@main/LiquidIsland-2.5.1.8b-LXH-final105.apk",
+    "sha256": "485ea7fa7541aed635007f8c0ba295b633db55ea440c09a678a43fdd9f33e6df",
+    "size": 20288466
   },
   "force": true
 }
