@@ -1,10 +1,10 @@
 {
-  "version": "fix10b",
+  "version": "2.5.1.fix10b",
   "versionCode": 27,
   "apk": {
-    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/LXHei1314/liquidisland-ota/main/LiquidIsland-fix10b-LXH-final113.apk",
-    "sha256": "38bd7bc0e5e55bb82db1d3c62825b25c0beac93ea60fc79fe515a6b4509c3d49",
-    "size": 20308946
+    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/LXHei1314/liquidisland-ota/main/LiquidIsland-2.5.1.fix10b-LXH-final113.apk",
+    "sha256": "a826cb272f57804243d783af3139755389bb388940ea36ea7f3d0a6a452376c7",
+    "size": 20313042
   },
   "force": true
 }
