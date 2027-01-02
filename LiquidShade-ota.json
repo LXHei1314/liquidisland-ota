@@ -2,12 +2,12 @@
   "pkg": "io.liquidshade",
   "versionName": "0.1.88",
   "versionCode": 89,
-  "apkSha256": "de165e33b3ccf50170756112bc1ad069335dffbb8d4bf272795313cbcf9698fa",
+  "apkSha256": "44aa31e84e786ac825401893a3ad27abf91ac19b1cf650ee1c1c0cf595d26f99",
   "apkSize": 20843023,
   "apkUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/LXHei1314/liquidisland-ota/main/LiquidShade-0.1.88-zh.apk",
   "keyId": "1",
   "minSdk": 26,
   "notes": "LiquidShade 0.1.88 更新",
-  "publishedAt": "2027-01-02T11:52:47Z",
-  "sig": "MEYCIQDKChXd7sKHD2OTqaIsakfrpL7R1nZ9uW0cEnJ2Os9M3QIhAN/kU5QefsK0XixFUuiLl/2tPSdRholpnEsHokynAbkK"
+  "publishedAt": "2027-01-02T12:28:20Z",
+  "sig": "MEYCIQCmWH7QENcybI5MU6uMq+R/BpqYPQy92oCWjT1+d4xUiwIhAN954nl9PNC+lWN41gh3IEbQ1v4C5uy4VJys+WLp72/U"
 }
